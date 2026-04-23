@@ -1,0 +1,27 @@
+# de Unity
+Library/
+Temp/
+Logs/
+UserSettings/
+
+# Builds
+Exportado/
+ExportadoApk/
+
+# Plastic SCM
+.plastic/
+ignore.conf
+
+# IDE (Visual Studio)
+.vs/
+.vsconfig
+*.csproj
+*.sln
+*.slnx
+
+# Temp / misc
+.utmp/
+
+# archivos de SO
+.DS_Store
+Thumbs.db
